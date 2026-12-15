@@ -1,0 +1,34 @@
+title = "Times tables"
+summary = "Count equal groups quickly."
+order = 3
+stage = "Going further"
+checked = "2026-12-14"
+
+[[step]]
+title = "Equal groups"
+text = "3 × 4 means 3 groups of 4. Counting them all gives 12."
+figure = "array:3x4"
+
+[[step]]
+title = "Turn it round"
+text = "4 groups of 3 also make 12. So if you know 3 × 4, you know 4 × 3 as well."
+figure = "array:4x3"
+
+[practice]
+generator = "multiply"
+
+[[practice.level]]
+name = "2, 5 and 10"
+tables = [2, 5, 10]
+
+[[practice.level]]
+name = "3, 4 and 6"
+tables = [3, 4, 6]
+
+[[practice.level]]
+name = "7, 8 and 9"
+tables = [7, 8, 9]
+
+[[practice.level]]
+name = "1 to 12"
+tables = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]

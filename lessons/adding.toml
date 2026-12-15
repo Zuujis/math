@@ -1,0 +1,39 @@
+title = "Adding"
+summary = "Put two groups together."
+order = 1
+stage = "Start here"
+checked = "2026-12-14"
+
+[[step]]
+title = "Put them together"
+text = "Adding means putting groups together and counting them all. Here are 3 counters and 4 more. Together there are 7, so 3 + 4 = 7."
+figure = "sum:3+4"
+
+[[step]]
+title = "Either way round"
+text = "4 + 3 also makes 7. You can start with the bigger number and count on: 4, then 5, 6, 7."
+figure = "sum:4+3"
+
+[[step]]
+title = "Make a ten"
+text = "To add 8 + 5, take 2 from the 5 to fill up the 8 to 10. Then 3 are left: 10 + 3 = 13."
+figure = "sum:8+5"
+
+[practice]
+generator = "add"
+
+[[practice.level]]
+name = "Up to 5"
+max = 5
+
+[[practice.level]]
+name = "Up to 10"
+max = 10
+
+[[practice.level]]
+name = "Up to 20"
+max = 20
+
+[[practice.level]]
+name = "Up to 100"
+max = 100

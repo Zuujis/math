@@ -1,0 +1,30 @@
+title = "Taking away"
+summary = "Remove some and count what is left."
+order = 2
+stage = "Next step"
+checked = "2026-12-14"
+
+[[step]]
+title = "Take some away"
+text = "Taking away is also called subtracting. Start with 7 counters and cross out 3. There are 4 left, so 7 − 3 = 4."
+figure = "take:7-3"
+
+[[step]]
+title = "Check by adding"
+text = "Add back what you took away. 4 + 3 = 7, so the answer fits."
+figure = "sum:4+3"
+
+[practice]
+generator = "subtract"
+
+[[practice.level]]
+name = "Up to 10"
+max = 10
+
+[[practice.level]]
+name = "Up to 20"
+max = 20
+
+[[practice.level]]
+name = "Up to 100"
+max = 100
