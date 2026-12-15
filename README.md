@@ -1,6 +1,6 @@
-# Maths lessons
+# Math lessons
 
-The Maths lessons of [Zuujis Learn](https://learn.zuujis.com), a free app that teaches many subjects to any age.
+The math lessons of [Zuujis Learn](https://learn.zuujis.com), a free app that teaches many subjects to any age.
 
 - `subject.toml`: the subject's title and summary.
 - `lessons/`: one file per lesson.
