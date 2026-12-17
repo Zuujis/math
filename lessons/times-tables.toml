@@ -1,18 +1,53 @@
 title = "Times tables"
 summary = "Count equal groups quickly."
-order = 3
+order = 5
 stage = "Going further"
-checked = "2026-12-14"
+checked = "2026-12-17"
+
+[[source]]
+title = "OpenStax Prealgebra 2e: Multiply Whole Numbers"
+url = "https://openstax.org/books/prealgebra-2e/pages/1-4-multiply-whole-numbers"
 
 [[step]]
 title = "Equal groups"
-text = "3 × 4 means 3 groups of 4. Counting them all gives 12."
+text = "3 × 4 means 3 groups of 4. Here they are as 3 rows of 4. Counting them all gives 12."
 figure = "array:3x4"
+
+[step.check]
+kind = "type"
+prompt = "How many dots are in 2 rows of 5?"
+figure = "array:2x5"
+answer = "10"
+accept = ["ten"]
+why = "5 and 5 more make 10, so 2 × 5 = 10."
 
 [[step]]
 title = "Turn it round"
-text = "4 groups of 3 also make 12. So if you know 3 × 4, you know 4 × 3 as well."
+text = "4 rows of 3 also make 12. So if you know 3 × 4, you know 4 × 3 as well."
 figure = "array:4x3"
+
+[step.check]
+prompt = "6 × 2 = 12. So what is 2 × 6?"
+answer = "12"
+wrong = ["8", "6", "26"]
+why = "Turning a multiplication round does not change the answer."
+
+[[step]]
+kind = "example"
+title = "Count in steps"
+text = "To find 4 × 5, count in fives, four times: 5, 10, 15, 20. So 4 × 5 = 20."
+figure = "array:4x5"
+
+[step.check]
+prompt = "Count in twos, three times: 2, 4, … What is 3 × 2?"
+answer = "6"
+wrong = ["5", "8", "32"]
+why = "2, 4, 6. Three twos make 6."
+
+[[step]]
+kind = "fact"
+title = "Times one and times zero"
+text = "Any number times 1 stays the same: 7 × 1 = 7. Any number times 0 is 0: 7 × 0 = 0, because 7 groups of nothing is nothing."
 
 [practice]
 generator = "multiply"

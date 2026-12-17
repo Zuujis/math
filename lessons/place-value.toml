@@ -1,0 +1,108 @@
+title = "Tens and ones"
+summary = "What each digit in a number is worth."
+order = 3
+stage = "Next step"
+checked = "2026-12-17"
+
+[[source]]
+title = "OpenStax Prealgebra 2e: Introduction to Whole Numbers"
+url = "https://openstax.org/books/prealgebra-2e/pages/1-1-introduction-to-whole-numbers"
+
+[[step]]
+title = "Tens and ones"
+text = "In 34, the 3 means 3 tens and the 4 means 4 ones. 3 tens is 30, so 34 is 30 and 4 more. Where a digit sits tells you what it is worth."
+
+[step.check]
+kind = "type"
+prompt = "How many tens are in 52?"
+answer = "5"
+accept = ["five"]
+why = "The 5 is in the tens place, so 52 is 5 tens and 2 ones."
+
+[[step]]
+title = "Past ten"
+text = "13 is 1 ten and 3 ones. On the number line, count 10, then 3 more: 11, 12, 13."
+figure = "numberline:0..20@13"
+
+[step.check]
+prompt = "Which number is 4 tens and 7 ones?"
+answer = "47"
+wrong = ["74", "11", "407"]
+why = "4 tens is 40, and 7 more makes 47."
+
+[[step]]
+kind = "example"
+title = "Hundreds"
+text = "A third place on the left counts hundreds. 256 is 2 hundreds, 5 tens and 6 ones: 200 + 50 + 6."
+
+[step.check]
+kind = "type"
+prompt = "Which digit is in the hundreds place of 381?"
+answer = "3"
+accept = ["three"]
+why = "Counting from the right: 1 is ones, 8 is tens, 3 is hundreds."
+
+[[step]]
+kind = "fact"
+title = "Zero holds a place"
+text = "In 305 there are no tens. The 0 keeps the place empty, so the 3 still means 3 hundreds. Without it, 35 would be a different number."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "In 68, what does the 6 mean?"
+answer = "6 tens"
+wrong = ["6 ones", "6 hundreds", "68 ones"]
+why = "The 6 is in the tens place: 68 is 60 and 8."
+
+[[practice.question]]
+kind = "type"
+prompt = "How many ones are in 49?"
+answer = "9"
+accept = ["nine"]
+why = "The 9 is in the ones place."
+
+[[practice.question]]
+prompt = "Which number is 2 tens and 5 ones?"
+answer = "25"
+wrong = ["52", "7", "205"]
+why = "2 tens is 20, and 5 more makes 25."
+
+[[practice.question]]
+kind = "type"
+prompt = "What number is 7 tens and 0 ones?"
+answer = "70"
+accept = ["seventy"]
+why = "7 tens is 70, and there are no ones to add."
+
+[[practice.question]]
+prompt = "Which is the same as 400 + 30 + 2?"
+answer = "432"
+wrong = ["423", "4302", "9"]
+why = "4 hundreds, 3 tens and 2 ones make 432."
+
+[[practice.question]]
+prompt = "In 507, how many tens are there?"
+answer = "0"
+wrong = ["5", "7", "50"]
+why = "The 0 is in the tens place, so there are no tens."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these in order, smallest first."
+items = ["19", "91", "109", "190"]
+why = "19 has 1 ten. 91 has 9 tens. 109 and 190 both have 1 hundred, and 190 has more tens."
+
+[[practice.question]]
+prompt = "Which number is bigger?"
+answer = "61"
+wrong = ["16"]
+why = "61 has 6 tens. 16 has only 1 ten."
+
+[[practice.question]]
+kind = "type"
+prompt = "What is 10 more than 34?"
+answer = "44"
+accept = ["forty-four", "forty four"]
+why = "Adding 10 adds one more ten: 3 tens become 4 tens."

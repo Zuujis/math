@@ -1,0 +1,112 @@
+title = "Even and odd"
+summary = "Numbers that pair up, and numbers that leave one over."
+order = 6
+stage = "Going further"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Parity (mathematics)"
+url = "https://en.wikipedia.org/wiki/Parity_(mathematics)"
+
+[[source]]
+title = "OpenStax Prealgebra 2e: Find Multiples and Factors"
+url = "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors"
+
+[[step]]
+title = "Pairs"
+text = "8 counters make 4 pairs, with none left over. A number that makes pairs with none left over is even. Even numbers are the ones you say counting in twos: 2, 4, 6, 8."
+figure = "array:4x2"
+
+[step.check]
+prompt = "Here are 6 counters in pairs. Is 6 even or odd?"
+figure = "array:3x2"
+answer = "Even"
+wrong = ["Odd"]
+why = "6 makes 3 pairs with none left over."
+
+[[step]]
+title = "One left over"
+text = "7 counters make 3 pairs, and 1 is left over. A number that leaves 1 over is odd: 1, 3, 5, 7, 9."
+figure = "sum:6+1"
+
+[step.check]
+prompt = "Which of these is odd?"
+answer = "5"
+wrong = ["2", "4", "10"]
+why = "5 makes 2 pairs and 1 is left over."
+
+[[step]]
+kind = "example"
+title = "Look at the last digit"
+text = "For a big number, look only at its last digit. If it is 0, 2, 4, 6 or 8, the number is even. So 134 is even, because it ends in 4. 75 is odd, because it ends in 5."
+
+[step.check]
+prompt = "Is 1,238 even or odd?"
+answer = "Even"
+wrong = ["Odd"]
+why = "It ends in 8, so it is even."
+
+[[step]]
+kind = "fact"
+title = "Even and odd take turns"
+text = "Counting up, the numbers take turns: odd, even, odd, even. So the number just after an even number is always odd."
+figure = "numberline:0..10"
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "Is 12 even or odd?"
+answer = "Even"
+wrong = ["Odd"]
+why = "It ends in 2, so it is even."
+
+[[practice.question]]
+prompt = "Is 9 even or odd?"
+answer = "Odd"
+wrong = ["Even"]
+why = "9 makes 4 pairs with 1 left over."
+
+[[practice.question]]
+prompt = "Which number is even?"
+answer = "30"
+wrong = ["31", "33", "35"]
+why = "30 ends in 0, so it is even."
+
+[[practice.question]]
+prompt = "Which number is odd?"
+answer = "47"
+wrong = ["42", "44", "48"]
+why = "47 ends in 7, so it is odd."
+
+[[practice.question]]
+prompt = "Is 586 even or odd?"
+answer = "Even"
+wrong = ["Odd"]
+why = "Only the last digit matters, and 6 is even."
+
+[[practice.question]]
+kind = "type"
+prompt = "What is the next even number after 14?"
+answer = "16"
+accept = ["sixteen"]
+why = "Counting in twos: 14, 16."
+
+[[practice.question]]
+kind = "type"
+prompt = "What is the next odd number after 7?"
+answer = "9"
+accept = ["nine"]
+why = "Odd numbers go 7, 9, 11, skipping the even 8."
+
+[[practice.question]]
+prompt = "11 children pair up. How many are left without a partner?"
+answer = "1"
+wrong = ["0", "2", "5"]
+why = "11 is odd: 5 pairs and 1 left over."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these even numbers in order, smallest first."
+items = ["2", "8", "20", "28"]
+why = "Compare the tens first, then the ones."

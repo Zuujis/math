@@ -1,0 +1,133 @@
+title = "Telling the time"
+summary = "Read the hands on a clock."
+order = 4
+stage = "Next step"
+checked = "2026-12-17"
+
+[[source]]
+title = "Wikipedia: Clock face"
+url = "https://en.wikipedia.org/wiki/Clock_face"
+
+[[source]]
+title = "Wikipedia: Hour"
+url = "https://en.wikipedia.org/wiki/Hour"
+
+[[step]]
+title = "Two hands"
+text = "A clock has a short hand and a long hand. The short hand shows the hour. When the long hand points straight up to 12, it is the start of the hour. Here the short hand points to 3: it is 3 o'clock."
+figure = "clock:3:00"
+
+[step.check]
+prompt = "What time does this clock show?"
+figure = "clock:7:00"
+answer = "7 o'clock"
+wrong = ["12 o'clock", "6 o'clock", "8 o'clock"]
+why = "The long hand is on 12 and the short hand points to 7."
+
+[[step]]
+title = "Half past"
+text = "The long hand goes round once every hour. Halfway round it points down to 6: that is half past. At half past 4 the short hand is halfway between 4 and 5."
+figure = "clock:4:30"
+
+[step.check]
+prompt = "What time does this clock show?"
+figure = "clock:9:30"
+answer = "Half past 9"
+wrong = ["9 o'clock", "Half past 6", "Half past 10"]
+why = "The long hand is on 6, so it is half past. The short hand has gone just past 9."
+
+[[step]]
+title = "Quarter past and quarter to"
+text = "A quarter of the way round, the long hand points to 3: quarter past. Three quarters of the way round, it points to 9: quarter to the next hour. This clock shows quarter past 2."
+figure = "clock:2:15"
+
+[step.check]
+prompt = "The long hand points to 9 and the short hand is nearly at 8. What time is it?"
+figure = "clock:7:45"
+answer = "Quarter to 8"
+wrong = ["Quarter past 8", "Quarter past 7", "9 o'clock"]
+why = "The long hand on 9 means quarter to. The next hour is 8."
+
+[[step]]
+kind = "example"
+title = "Count in fives"
+text = "Each number the long hand passes is 5 more minutes. Here it points to 4: count 5, 10, 15, 20. It is 20 minutes past 10, which is written 10:20."
+figure = "clock:10:20"
+
+[step.check]
+kind = "type"
+prompt = "The long hand points to 5. How many minutes past the hour is it?"
+figure = "clock:1:25"
+answer = "25"
+accept = ["twenty-five", "twenty five"]
+why = "5, 10, 15, 20, 25: five steps of 5 minutes."
+
+[[step]]
+kind = "fact"
+title = "Round and round"
+text = "An hour has 60 minutes, and a day has 24 hours. The short hand goes round the clock twice each day, and the long hand goes round once every hour."
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "What time does this clock show?"
+figure = "clock:5:00"
+answer = "5 o'clock"
+wrong = ["12 o'clock", "5:30", "Half past 12"]
+why = "The long hand is on 12 and the short hand points to 5."
+
+[[practice.question]]
+prompt = "What time does this clock show?"
+figure = "clock:11:30"
+answer = "Half past 11"
+wrong = ["Half past 6", "11 o'clock", "Half past 12"]
+why = "The long hand is on 6: half past. The short hand is between 11 and 12."
+
+[[practice.question]]
+prompt = "What time does this clock show?"
+figure = "clock:6:15"
+answer = "Quarter past 6"
+wrong = ["Quarter to 6", "Quarter past 3", "6 o'clock"]
+why = "The long hand on 3 means quarter past."
+
+[[practice.question]]
+prompt = "What time does this clock show?"
+figure = "clock:3:45"
+answer = "Quarter to 4"
+wrong = ["Quarter past 4", "Quarter to 3", "Half past 3"]
+why = "The long hand on 9 means quarter to. The short hand is nearly at 4."
+
+[[practice.question]]
+kind = "type"
+prompt = "How many minutes are there in an hour?"
+answer = "60"
+accept = ["sixty"]
+why = "The long hand takes 60 minutes to go once round."
+
+[[practice.question]]
+kind = "type"
+prompt = "How many hours are there in a day?"
+answer = "24"
+accept = ["twenty-four", "twenty four"]
+why = "A day has 24 hours, so the short hand goes round twice."
+
+[[practice.question]]
+prompt = "Which hand shows the hour?"
+answer = "The short hand"
+wrong = ["The long hand"]
+why = "The short hand shows the hour; the long hand shows the minutes."
+
+[[practice.question]]
+kind = "type"
+prompt = "How many minutes past 8 is it?"
+figure = "clock:8:10"
+answer = "10"
+accept = ["ten"]
+why = "The long hand points to 2: 5, 10."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these times in order, earliest first."
+items = ["7 o'clock", "Quarter past 7", "Half past 7", "Quarter to 8"]
+why = "The long hand goes round from 12 to 3, then 6, then 9, then on to 8 o'clock."

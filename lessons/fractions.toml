@@ -1,0 +1,114 @@
+title = "Fractions"
+summary = "Halves, quarters and other equal parts."
+order = 7
+stage = "Going further"
+checked = "2026-12-17"
+
+[[source]]
+title = "OpenStax Prealgebra 2e: Visualize Fractions"
+url = "https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions"
+
+[[step]]
+title = "Equal parts"
+text = "This bar is cut into 2 equal parts, and 1 part is shaded. One of two equal parts is one half, written 1/2."
+figure = "fraction:1/2"
+
+[step.check]
+prompt = "This bar is cut into 4 equal parts. What is one of them called?"
+figure = "fraction:1/4"
+answer = "One quarter"
+wrong = ["One half", "One third", "Four"]
+why = "One of 4 equal parts is one quarter, written 1/4."
+
+[[step]]
+title = "Top and bottom"
+text = "In 3/4, the bottom number, 4, says how many equal parts the whole is cut into. The top number, 3, says how many of them you have. The bottom number is the denominator and the top is the numerator."
+figure = "fraction:3/4"
+
+[step.check]
+kind = "type"
+prompt = "What fraction of this bar is shaded?"
+figure = "fraction:2/5"
+answer = "2/5"
+accept = ["two fifths", "2 fifths", "two-fifths"]
+why = "The bar has 5 equal parts and 2 are shaded."
+
+[[step]]
+kind = "example"
+title = "The same amount"
+text = "Cut each half in two, and the bar has 4 parts. 2 of them are shaded, so 2/4 covers the same amount as 1/2."
+figure = "fraction:2/4"
+
+[step.check]
+prompt = "Which is the same amount as 1/2?"
+answer = "3/6"
+wrong = ["1/6", "2/6", "6/3"]
+why = "3 of 6 equal parts is half of the whole."
+
+[[step]]
+kind = "fact"
+title = "A whole"
+text = "When every part is shaded, you have the whole thing. So 4/4, 8/8 and 2/2 are all one whole."
+figure = "fraction:4/4"
+
+[practice]
+generator = "written"
+
+[[practice.question]]
+prompt = "What fraction is shaded?"
+figure = "fraction:1/3"
+answer = "1/3"
+wrong = ["1/2", "3/1", "2/3"]
+why = "3 equal parts, and 1 is shaded."
+
+[[practice.question]]
+prompt = "What fraction is shaded?"
+figure = "fraction:3/8"
+answer = "3/8"
+wrong = ["5/8", "3/5", "8/3"]
+why = "8 equal parts, and 3 are shaded."
+
+[[practice.question]]
+kind = "type"
+prompt = "What fraction is shaded?"
+figure = "fraction:5/6"
+answer = "5/6"
+accept = ["five sixths", "5 sixths", "five-sixths"]
+why = "6 equal parts, and 5 are shaded."
+
+[[practice.question]]
+prompt = "In 2/3, how many equal parts is the whole cut into?"
+answer = "3"
+wrong = ["2", "5", "6"]
+why = "The bottom number tells you how many equal parts."
+
+[[practice.question]]
+prompt = "Which is more?"
+answer = "3/4"
+wrong = ["1/4"]
+why = "Both are in quarters, and 3 quarters is more than 1."
+
+[[practice.question]]
+prompt = "Which is more?"
+answer = "1/2"
+wrong = ["1/8"]
+why = "Cutting into more parts makes each part smaller, so an eighth is less than a half."
+
+[[practice.question]]
+prompt = "Which is one whole?"
+answer = "5/5"
+wrong = ["1/5", "5/1", "4/5"]
+why = "All 5 of 5 equal parts make the whole."
+
+[[practice.question]]
+prompt = "Which is the same amount as 1/2?"
+figure = "fraction:4/8"
+answer = "4/8"
+wrong = ["1/8", "2/8", "8/4"]
+why = "4 of 8 equal parts is half."
+
+[[practice.question]]
+kind = "order"
+prompt = "Put these in order, smallest first."
+items = ["1/8", "3/8", "5/8", "7/8"]
+why = "They are all eighths, so more eighths means more."
